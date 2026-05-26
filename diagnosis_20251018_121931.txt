@@ -1,0 +1,2 @@
+Disease: Flu
+Solution: Rest, drink fluids, and take antipyretics if needed.
